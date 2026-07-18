@@ -1,0 +1,41 @@
+doctor_id,doctor_name,department,years_experience
+1,Dr. Hudson,Orthopedics,20
+2,Dr. Chen,General Medicine,7
+3,Dr. Montoya,General Medicine,22
+4,Dr. Ramirez,Orthopedics,9
+5,Dr. Pearson,Emergency,28
+6,Dr. Macdonald,Orthopedics,28
+7,Dr. Stout,Cardiology,10
+8,Dr. Lopez,Emergency,17
+9,Dr. Pearson,Pediatrics,22
+10,Dr. Williamson,General Medicine,30
+11,Dr. Gordon,Emergency,30
+12,Dr. Burch,General Medicine,19
+13,Dr. Rice,Cardiology,18
+14,Dr. Wallace,General Medicine,7
+15,Dr. Acevedo,Cardiology,22
+16,Dr. Reid,Emergency,30
+17,Dr. Turner,Emergency,21
+18,Dr. Parker,General Medicine,18
+19,Dr. Crawford,General Medicine,12
+20,Dr. Williams,General Medicine,23
+21,Dr. Lawson,Neurology,18
+22,Dr. Fitzgerald,Orthopedics,17
+23,Dr. Simmons,Pediatrics,16
+24,Dr. Bradford,Cardiology,11
+25,Dr. Reilly,Orthopedics,23
+26,Dr. Peters,Cardiology,22
+27,Dr. Maldonado,Emergency,4
+28,Dr. Wilson,Cardiology,11
+29,Dr. Brown,Pediatrics,15
+30,Dr. Whitney,Neurology,11
+31,Dr. Mitchell,Emergency,18
+32,Dr. Lewis,Emergency,17
+33,Dr. Mosley,General Medicine,30
+34,Dr. Brady,General Medicine,3
+35,Dr. Martinez,General Medicine,25
+36,Dr. Morris,Cardiology,21
+37,Dr. Sanchez,Pediatrics,29
+38,Dr. Nelson,Cardiology,25
+39,Dr. Smith,Orthopedics,23
+40,Dr. Warren,Emergency,15

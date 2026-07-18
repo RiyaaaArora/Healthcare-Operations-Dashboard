@@ -1,0 +1,151 @@
+bed_id,department,ward_type
+1,General Medicine,General
+2,Neurology,General
+3,General Medicine,Private
+4,Neurology,General
+5,Orthopedics,General
+6,Pediatrics,General
+7,Neurology,Semi-Private
+8,Cardiology,General
+9,Pediatrics,General
+10,General Medicine,General
+11,Neurology,General
+12,General Medicine,General
+13,Cardiology,Semi-Private
+14,Emergency,General
+15,Emergency,General
+16,Neurology,Private
+17,Emergency,ICU
+18,General Medicine,Semi-Private
+19,Orthopedics,Private
+20,General Medicine,Semi-Private
+21,Neurology,General
+22,General Medicine,Private
+23,Pediatrics,General
+24,General Medicine,Semi-Private
+25,Emergency,Semi-Private
+26,Emergency,General
+27,Orthopedics,Semi-Private
+28,Pediatrics,ICU
+29,Emergency,General
+30,General Medicine,Private
+31,General Medicine,Semi-Private
+32,General Medicine,Semi-Private
+33,Neurology,ICU
+34,General Medicine,Semi-Private
+35,Neurology,Semi-Private
+36,Neurology,General
+37,Orthopedics,General
+38,Neurology,Private
+39,Emergency,Private
+40,General Medicine,Semi-Private
+41,Pediatrics,ICU
+42,Emergency,Semi-Private
+43,Neurology,ICU
+44,Neurology,General
+45,Cardiology,Semi-Private
+46,Neurology,General
+47,Cardiology,Private
+48,Orthopedics,General
+49,Orthopedics,Private
+50,Pediatrics,General
+51,General Medicine,General
+52,Pediatrics,Private
+53,General Medicine,General
+54,Cardiology,General
+55,Orthopedics,General
+56,Neurology,General
+57,Emergency,General
+58,Neurology,Semi-Private
+59,Neurology,Private
+60,General Medicine,General
+61,Orthopedics,General
+62,Emergency,ICU
+63,Pediatrics,Private
+64,Pediatrics,General
+65,Neurology,General
+66,Orthopedics,General
+67,General Medicine,General
+68,General Medicine,General
+69,Emergency,General
+70,Cardiology,Semi-Private
+71,Neurology,General
+72,General Medicine,General
+73,General Medicine,Semi-Private
+74,Pediatrics,General
+75,Orthopedics,General
+76,Cardiology,Private
+77,Pediatrics,General
+78,General Medicine,ICU
+79,Emergency,General
+80,General Medicine,Private
+81,Emergency,Semi-Private
+82,General Medicine,Semi-Private
+83,General Medicine,General
+84,General Medicine,ICU
+85,Pediatrics,Semi-Private
+86,Emergency,Semi-Private
+87,Neurology,Semi-Private
+88,Cardiology,Semi-Private
+89,Pediatrics,General
+90,Orthopedics,Semi-Private
+91,Emergency,General
+92,General Medicine,ICU
+93,Orthopedics,Semi-Private
+94,Neurology,General
+95,Neurology,General
+96,Orthopedics,General
+97,Cardiology,Semi-Private
+98,Emergency,General
+99,Emergency,Semi-Private
+100,General Medicine,ICU
+101,Pediatrics,General
+102,Orthopedics,Private
+103,Cardiology,General
+104,Pediatrics,ICU
+105,Emergency,General
+106,Cardiology,Private
+107,Emergency,General
+108,Cardiology,Semi-Private
+109,Emergency,ICU
+110,Neurology,Private
+111,Cardiology,Semi-Private
+112,Cardiology,Private
+113,General Medicine,ICU
+114,Orthopedics,General
+115,Cardiology,General
+116,Pediatrics,Private
+117,General Medicine,Private
+118,Emergency,Semi-Private
+119,General Medicine,ICU
+120,Emergency,Semi-Private
+121,Emergency,General
+122,Cardiology,Semi-Private
+123,Pediatrics,General
+124,General Medicine,General
+125,Cardiology,General
+126,Emergency,Semi-Private
+127,Cardiology,Semi-Private
+128,Emergency,Semi-Private
+129,Pediatrics,General
+130,Pediatrics,General
+131,Pediatrics,Semi-Private
+132,Pediatrics,Private
+133,Pediatrics,Semi-Private
+134,General Medicine,Semi-Private
+135,Cardiology,Semi-Private
+136,Neurology,Private
+137,Emergency,Private
+138,Neurology,ICU
+139,General Medicine,Private
+140,Emergency,Private
+141,General Medicine,Semi-Private
+142,General Medicine,General
+143,Orthopedics,Private
+144,Cardiology,Private
+145,Orthopedics,General
+146,Cardiology,Private
+147,Neurology,General
+148,Cardiology,General
+149,Orthopedics,General
+150,Orthopedics,Semi-Private

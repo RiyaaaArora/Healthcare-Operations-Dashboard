@@ -1,0 +1,30 @@
+/* Hospital Operations Dashboard — DAX Measures
+   Import: doctors.csv, beds.csv, admissions.csv
+   Relationship: doctors[doctor_id] -> admissions[doctor_id]
+   Create these measures in the `admissions` table. */
+
+Total Admissions = DISTINCTCOUNT ( admissions[admission_id] )
+
+Total Revenue = SUM ( admissions[revenue] )
+
+Avg Length of Stay = AVERAGE ( admissions[length_of_stay_days] )
+
+Avg Waiting Time (min) = AVERAGE ( admissions[waiting_time_minutes] )
+
+Avg Patient Satisfaction = AVERAGE ( admissions[patient_satisfaction] )
+
+Revenue per Admission = DIVIDE ( [Total Revenue], [Total Admissions], 0 )
+
+Emergency Admissions =
+CALCULATE ( [Total Admissions], admissions[admission_type] = "Emergency" )
+
+Emergency Admission % = DIVIDE ( [Emergency Admissions], [Total Admissions], 0 )
+
+Total Beds = DISTINCTCOUNT ( beds[bed_id] )
+
+-- Approximate bed occupancy: admissions overlapping a period / available beds
+-- (For a true daily occupancy rate, build a date-spine table expanding
+--  admission_date to discharge_date, one row per bed-day.)
+Bed Utilization Ratio = DIVIDE ( [Total Admissions], [Total Beds], 0 )
+
+Patients per Doctor = DIVIDE ( [Total Admissions], DISTINCTCOUNT ( admissions[doctor_id] ), 0 )
